@@ -1,0 +1,36 @@
+# NeuroManager
+A workflow analysis based simulation management engine for computational neuroscience
+
+## This page is <<< under construction >>>
+
+## Introduction
+Welcome to NeuroManager!
+
+NeuroManager is an object-oriented software suite that automates the workflow of neuroscience simulation job submissions when using heterogeneous computational resources, simulators, and simulation tasks. 
+
+The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of heterogeneous computational resources, from desktops to super computer clusters, and (3) improves tracking of simulator/simulation evolution. 
+
+NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. The software creates a simulator pool that allows the user to run multiple simulations simultaneously.
+
+
+## Installation and operation
+All installation and operation instructions are located in the "User and Programmer's Guide" in the UserGuide folder.
+
+## Paper
+
+The final Frontiers in Neuroinformatics article and Supplemental Material can be seen [here](http://journal.frontiersin.org/article/10.3389/fninf.2015.00024/abstract).
+
+### Citation
+BibTex format:
+
+@ARTICLE{10.3389/fninf.2015.00024,
+ AUTHOR={Stockton, David Bruce  and  Santamaria, Fidel},   
+ TITLE={NeuroManager: A workflow analysis based simulation management engine for computational neuroscience},      
+ JOURNAL={Frontiers in Neuroinformatics},      
+ VOLUME={9},      
+ YEAR={2015},      
+ NUMBER={24},     
+ URL={http://www.frontiersin.org/neuroinformatics/10.3389/fninf.2015.00024/abstract},       
+ DOI={10.3389/fninf.2015.00024},      
+ ISSN={1662-5196} ,      
+ ABSTRACT={We developed NeuroManager, an object-oriented simulation management software engine for computational neuroscience. NeuroManager automates the workflow of simulation job submissions when using heterogeneous computational resources, simulators, and simulation tasks. The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of heterogeneous computational resources, from desktops to super computer clusters, and (3) improves tracking of simulator/simulation evolution. We implemented NeuroManager in MATLAB, a widely used engineering and scientific language, for its signal and image processing tools, prevalence in electrophysiology analysis, and increasing use in college Biology education. To design and develop NeuroManager we analyzed the workflow of simulation submission for a variety of simulators, operating systems, and computational resources, including the handling of input parameters, data, models, results, and analyses. This resulted in 22 stages of simulation submission workflow. The software incorporates progress notification, automatic organization, labeling, and time-stamping of data and results, and integrated access to MATLAB's analysis and visualization tools. NeuroManager provides users with the tools to automate daily tasks, and assists principal investigators in tracking and recreating the evolution of research projects performed by multiple people. Overall, NeuroManager provides the infrastructure needed to improve workflow, manage multiple simultaneous simulations, and maintain provenance of the potentially large amounts of data produced during the course of a research project.}}
