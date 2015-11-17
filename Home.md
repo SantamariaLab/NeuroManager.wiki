@@ -1,20 +1,25 @@
 # NeuroManager
-A workflow analysis based simulation management engine for computational neuroscience
+A workflow-analysis-based simulation management engine for computational neuroscience.
 
-## This page is <<< under construction >>>
+### This page is <<< under construction >>>
 
 ## Introduction
 Welcome to NeuroManager!
 
-NeuroManager is an object-oriented software suite that automates the workflow of neuroscience simulation job submissions when using heterogeneous computational resources, simulators, and simulation tasks. 
+NeuroManager is an object-oriented software suite written in MATLAB.  NeuroManager automates the workflow of neuroscience simulation job submissions when using heterogeneous computational resources, simulators, and simulation tasks. 
 
-The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of heterogeneous computational resources, from desktops to super computer clusters, and (3) improves tracking of simulator/simulation evolution. 
+The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of various computational resources, from desktops to super computer clusters, and (3) improves tracking of simulator/simulation evolution. 
 
-NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. The software creates a simulator pool that allows the user to run multiple simulations simultaneously.
+NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. The software creates a pool of Simulators that allows the user to run multiple simulations simultaneously without having to deal with machine or cluster differences, without having to move files, and without having to write a job file.
+
+The user configures the Simulator by inheriting from Simulator classes.  We give numerous examples of how to do this in the [User Guide](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).
 
 
 ## Installation and operation
-All installation and operation instructions are located in the "User and Programmer's Guide" in the UserGuide folder.
+All installation and operation instructions are located in the "User and Programmer's Guide" in [the UserGuide folder](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).
+
+## Versions
+See the [Versions Page](https://github.com/SantamariaLab/NeuroManager/wiki/Versions) for release descriptions.
 
 ## Paper
 
