@@ -6,9 +6,9 @@ Welcome to NeuroManager!
 
 NeuroManager is an object-oriented software suite written in MATLAB.  NeuroManager automates the workflow of neuroscience simulation job submissions when using heterogeneous computational resources, simulators, and simulation tasks. 
 
-The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of various computational resources, from desktops to super computer clusters, and (3) improves tracking of simulator/simulation evolution. 
+The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of various computational resources, from desktops to super computer clusters to public and private clouds, and (3) improves tracking of simulator/simulation evolution. 
 
-NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. The software creates a pool of Simulators that allows the user to run multiple simulations simultaneously without having to deal with machine or cluster differences, without having to move files, and without having to write a job file.
+NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. The latest version (0.981) also adds support for cloud servers -- both persistent and ephemeral!  The software creates a pool of Simulators that allows the user to run multiple simulations simultaneously without having to deal with machine, cluster, or cloud differences, without having to move files, and without having to write a job file.
 
 The user configures the Simulator by inheriting from Simulator classes.  We give numerous examples of how to do this in the [User Guide](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).
 
