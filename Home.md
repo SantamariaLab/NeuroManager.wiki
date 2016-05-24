@@ -12,12 +12,18 @@ NeuroManager works with servers running UNIX variants and clusters using the SGE
 
 The user configures the Simulator by inheriting from Simulator classes.  We give numerous examples of how to do this in the [User Guide](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).
 
-
 ## Installation and operation
 All installation and operation instructions are located in the "User and Programmer's Guide" in [the UserGuide folder](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).  Changes leading to v0.981 are discussed in the Addendum also in that folder.
 
 ## Versions
 See the [Versions Page](https://github.com/SantamariaLab/NeuroManager/wiki/Versions) for release descriptions.
+
+## Published work using NeuroManager
+In two published works using NeuroManager, Drs. Wondimu Teka and Fidel Santamaria investigated the effects of adding a fractional nature to the Leaky Integrate and Fire simulator and to the Hodgkin-Huxley simulator:
+
+Teka, W.; Marinov, T. M. & Santamaria, F. **Neuronal spike timing adaptation described with a fractional leaky integrate-and-fire model.** _PLoS Comput Biol_, UTSA Neurosciences Institute, The University of Texas at San Antonio, San Antonio, Texas, United States of America., 2014, 10, e1003526 [Access the paper here.](http://dx.doi.org/10.1371/journal.pcbi.1003526)
+
+Teka, W.; Stockton, D. B. & Santamaria, F. **Power-Law Dynamics of Membrane Conductances Increase Spiking Diversity in a Hodgkin--Huxley Model.** _PLoS Comput Biol_, 2016, 12  [Access the article here.](http://dx.doi.org/10.1371/journal.pcbi.1004776)
 
 ## Paper
 
