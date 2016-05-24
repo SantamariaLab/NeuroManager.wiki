@@ -16,7 +16,7 @@ The user configures the Simulator by inheriting from Simulator classes.  We give
 
 
 ## Installation and operation
-All installation and operation instructions are located in the "User and Programmer's Guide" in [the UserGuide folder](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).
+All installation and operation instructions are located in the "User and Programmer's Guide" in [the UserGuide folder](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).  Changes leading to v0.981 are discussed in the Addendum also in that folder.
 
 ## Versions
 See the [Versions Page](https://github.com/SantamariaLab/NeuroManager/wiki/Versions) for release descriptions.
