@@ -12,4 +12,5 @@
 * Improved Simulator naming for uniqueness and brevity.
 * Improved logging.
 * Simplified user interface by moving machine config into the NeuroManager class.
+* Revised all examples to match the new format.
 
