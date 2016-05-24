@@ -1,8 +1,6 @@
 # NeuroManager
 A workflow-analysis-based simulation management engine for computational neuroscience.
 
-### This page is <<< under construction >>>
-
 ## Introduction
 Welcome to NeuroManager!
 
