@@ -26,7 +26,11 @@ Teka, W.; Marinov, T. M. & Santamaria, F. **Neuronal spike timing adaptation des
 Teka, W.; Stockton, D. B. & Santamaria, F. **Power-Law Dynamics of Membrane Conductances Increase Spiking Diversity in a Hodgkin--Huxley Model.** _PLoS Comput Biol_, 2016, 12  [Access the article here.](http://dx.doi.org/10.1371/journal.pcbi.1004776)
 
 ## Paper
-We have published a paper, "NeuroManager: A workflow analysis based simulation management engine for computational neuroscience", which introduces the NeuroManager software. The final Frontiers in Neuroinformatics article and Supplemental Material can be seen [here](http://journal.frontiersin.org/article/10.3389/fninf.2015.00024/abstract).
+We have published a paper which introduces the NeuroManager software:
+
+Stockton, D. B. & Santamaria, F. **NeuroManager: A workflow analysis based simulation management engine for computational neuroscience.** _Frontiers in Neuroinformatics_, 2015, 9 
+
+The final Frontiers in Neuroinformatics article and Supplemental Material can be seen [here](http://journal.frontiersin.org/article/10.3389/fninf.2015.00024/abstract).
 
 ### Citation
 BibTex format:
