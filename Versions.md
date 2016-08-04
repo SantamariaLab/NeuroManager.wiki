@@ -14,3 +14,6 @@
 * Simplified user interface by moving machine config into the NeuroManager class.
 * Revised all examples to match the new format.
 
+**No tag** --- Add EC2 configuration script.
+* Add to the Local Machine folder the script we used to configure an EC2 instance for NeuroManager use.
+
