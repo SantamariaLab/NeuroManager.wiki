@@ -8,17 +8,19 @@ NeuroManager is an object-oriented software suite written in MATLAB.  NeuroManag
 
 The object-oriented approach (1) provides flexibility to adapt to a variety of neuroscience simulators, (2) simplifies the use of various computational resources, from desktops to super computer clusters to public and private clouds, and (3) improves tracking of simulator/simulation evolution. 
 
-NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. The latest version (0.981) also adds support for cloud servers -- both persistent and ephemeral!  The software creates a pool of Simulators that allows the user to run multiple simulations simultaneously without having to deal with machine, cluster, or cloud differences, without having to move files, and without having to write a job file.
-
-The user configures the Simulator by inheriting from Simulator classes.  We give numerous examples of how to do this in the [User Guide](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).
+NeuroManager works with servers running UNIX variants and clusters using the SGE or SLURM cluster managers, and can be easily adapted to work with other cluster managers. Version 0.981 adds support for cloud servers -- both persistent and ephemeral!  The software creates a pool of Simulators that allows the user to run multiple simulations simultaneously without having to deal with machine, cluster, or cloud differences, without having to move files, and without having to write a job file.  The user configures the Simulator by inheriting from Simulator classes.  We give numerous examples of how to do this in the [User Guide](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).  The latest version (0.985) simplifies setup, operation, and need for licenses by using only one MATLAB compilation.
 
 ## Installation and operation
-All installation and operation instructions are located in the "User and Programmer's Guide" in [the UserGuide folder](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).  Changes leading to v0.981 are discussed in the [Addendum](https://github.com/SantamariaLab/NeuroManager/blob/master/UserGuide/NMUGAddendum.pdf).
+All installation and operation instructions are located in the "User and Programmer's Guide" in [the UserGuide folder](https://github.com/SantamariaLab/NeuroManager/tree/master/UserGuide).  Changes leading to v0.981 are discussed in the [Addendum](https://github.com/SantamariaLab/NeuroManager/blob/master/UserGuide/NMUGAddendum.pdf).  Changes leading to v0.985 are discussed in the [OneCompile Addendum](https://github.com/SantamariaLab/NeuroManager/blob/master/UserGuide/UGOneCompileAddendum.pdf).
 
 ## Versions
 See the [Versions Page](https://github.com/SantamariaLab/NeuroManager/wiki/Versions) for release descriptions.
 
 ## Published work using NeuroManager
+We investigated the use of cloud technology to run NEURON simulations using NeuroManager:
+
+Stockton, David B. and Santamaria, Fidel. **Automating NEURON Simulation Deployment in Cloud Resources.** _NeuroInformatics_, 2016. [Access the article here.](http://link.springer.com/article/10.1007/s12021-016-9315-8/fulltext.html)
+
 In two published works using NeuroManager, Drs. Wondimu Teka and Fidel Santamaria investigated the effects of adding a fractional nature to the Leaky Integrate and Fire simulator and to the Hodgkin-Huxley simulator:
 
 Teka, W.; Marinov, T. M. & Santamaria, F. **Neuronal spike timing adaptation described with a fractional leaky integrate-and-fire model.** _PLoS Comput Biol_, UTSA Neurosciences Institute, The University of Texas at San Antonio, San Antonio, Texas, United States of America., 2014, 10, e1003526 [Access the paper here.](http://dx.doi.org/10.1371/journal.pcbi.1003526)
