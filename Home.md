@@ -23,9 +23,9 @@ Stockton, David B. and Santamaria, Fidel. **Automating NEURON Simulation Deploym
 
 In two published works using NeuroManager, Drs. Wondimu Teka and Fidel Santamaria investigated the effects of adding a fractional nature to the Leaky Integrate and Fire simulator and to the Hodgkin-Huxley simulator:
 
-Teka, W.; Marinov, T. M. & Santamaria, F. **Neuronal spike timing adaptation described with a fractional leaky integrate-and-fire model.** _PLoS Comput Biol_, UTSA Neurosciences Institute, The University of Texas at San Antonio, San Antonio, Texas, United States of America., 2014, 10, e1003526 [Access the paper here.](http://dx.doi.org/10.1371/journal.pcbi.1003526)
-
 Teka, W.; Stockton, D. B. & Santamaria, F. **Power-Law Dynamics of Membrane Conductances Increase Spiking Diversity in a Hodgkin--Huxley Model.** _PLoS Comput Biol_, 2016, 12  [Access the article here.](http://dx.doi.org/10.1371/journal.pcbi.1004776)
+
+Teka, W.; Marinov, T. M. & Santamaria, F. **Neuronal spike timing adaptation described with a fractional leaky integrate-and-fire model.** _PLoS Comput Biol_, UTSA Neurosciences Institute, The University of Texas at San Antonio, San Antonio, Texas, United States of America., 2014, 10, e1003526 [Access the paper here.](http://dx.doi.org/10.1371/journal.pcbi.1003526)
 
 ## Paper
 We have published a paper which introduces the NeuroManager software:
