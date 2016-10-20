@@ -1,3 +1,10 @@
+**v0.986** --- User-determined maximum number of SimSpec parameters. 
+* The user can now set the maximum number of SimSpec parameters (default = 10) to 12, say, by including the pair 
+
+'maxNumSimSpecParams', 12
+
+in the NeuroManager constructor. As usual, any parameters beyond the max will be ignored.
+
 **v0.985** --- See User Guide OneCompile Addendum. 
 * The user now sets the simulator type just once, overtly.
 * MATLAB compilation is now done overtly, just once. This requires that all machines have the same MCR version as the MATLAB compiler used.
