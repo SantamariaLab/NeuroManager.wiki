@@ -1,3 +1,9 @@
+**v0.990** --- Support for MySQL Investigation Database.
+* The user can now create and automatically update a MySQL--based investigation database which stores all aspects of a simulation--based investigation, including input parameter vectors, results, feature extractions, and comparisons.  
+* The user can now integrate the use of the investigation database with tools that exploit the Allen Brain Institute Cell Types Database (see the [CellSurvey repository](https://github.com/SantamariaLab/ABICellSurvey) and the [ABIApiML repository](https://github.com/SantamariaLab/ABIApiML)).
+* We have included a few basic support classes to help the user run automated investigations, including a rudimentary metaheuristic class, and a comparator class.
+* The user can see these activities in action by examining and exploring a carefully crafted and tested example script called [MMInvDB](https://github.com/SantamariaLab/NeuroManager/blob/master/NeurSim/MiyashoMOD/MMInvDB/userMMInvDBSimSet.m) which illustrates use of data from the ABI Cell Types database together with a NEURON model from ModelDB.
+
 **v0.986** --- User-determined maximum number of SimSpec parameters. 
 * The user can now set the maximum number of SimSpec parameters (default = 10) to 12, say, by including the pair 
 
