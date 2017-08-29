@@ -17,6 +17,10 @@ All installation and operation instructions are located in the "User and Program
 See the [Versions Page](https://github.com/SantamariaLab/NeuroManager/wiki/Versions) for release descriptions.
 
 ## Published work using NeuroManager
+We combined use of electrophysiology data and feature extraction code from the [Allen Brain Institute Cell Types Database](http://celltypes.brain-map.org/) with scripts that use NeuroManager as the simulation engine:
+
+Stockton, David B. and Santamaria, Fidel. **Integrating the Allen Brain Institute Cell Types Database into Automated Neuroscience Workflow.** _NeuroInformatics_, 2017. [Access the article here.](https://doi.org/10.1007/s12021-017-9337-x)
+
 We investigated the use of cloud technology to run NEURON simulations using NeuroManager:
 
 Stockton, David B. and Santamaria, Fidel. **Automating NEURON Simulation Deployment in Cloud Resources.** _NeuroInformatics_, 2016. [Access the article here.](http://link.springer.com/article/10.1007/s12021-016-9315-8/fulltext.html)
